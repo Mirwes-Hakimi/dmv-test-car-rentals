@@ -78,6 +78,17 @@ body {
 }
 
 /* ─── NAVBAR ─────────────────────────────────────────────── */
+.notice-bar {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: #b91c1c;
+}
+
 .navbar {
   position: sticky;
   top: 0;

@@ -44,6 +44,7 @@ function App() {
 
   return (
     <div className="page">
+      <div className="notice-bar">Currently unavailable</div>
       <Navbar scrolled={scrolled} />
 
       {/* HERO */}
@@ -283,27 +284,6 @@ function App() {
           </div>
           <div className="contact-grid">
             <div className="contact-card">
-              <div className="contact-icon">📍</div>
-              <h4>Operations Base</h4>
-              <p>
-                5111 Old Redwood Hwy N
-                <br />
-                Petaluma, CA 94954
-              </p>
-              <a href="tel:19253348542" className="contact-link">
-                📞 925-334-8542
-              </a>
-            </div>
-            <div className="contact-card">
-              <div className="contact-icon">🏙️</div>
-              <h4>San Francisco Office</h4>
-              <p>
-                166 Geary St #1234
-                <br />
-                San Francisco, CA 94108
-              </p>
-            </div>
-            <div className="contact-card">
               <div className="contact-icon">🗺️</div>
               <h4>Service Area</h4>
               <p>
@@ -313,12 +293,9 @@ function App() {
             </div>
           </div>
           <div className="cta-row" style={{ marginTop: "2rem" }}>
-            <a href="tel:19253348542" className="btn btn-primary">
-              Call to Check Availability
-            </a>
             <a
               href={JOTFORM_BASE_URL}
-              className="btn btn-ghost"
+              className="btn btn-primary"
               target="_blank"
               rel="noreferrer"
             >

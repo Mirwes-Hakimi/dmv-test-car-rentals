@@ -32,9 +32,6 @@ export default function ThankYou() {
           <a href="/" className="btn btn-primary">
             Back to Home
           </a>
-          <a href="tel:19253348542" className="btn btn-ghost">
-            📞 Call 925-334-8542
-          </a>
         </div>
       </div>
     </div>

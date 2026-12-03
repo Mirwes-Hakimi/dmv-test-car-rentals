@@ -26,9 +26,6 @@ function Navbar({ scrolled }) {
             <a href="#contact">Contact</a>
           </nav>
           <div className="nav-actions">
-            <a href="tel:19253348542" className="btn btn-ghost btn-sm">
-              📞 925-334-8542
-            </a>
             <a
               href={JOTFORM_BASE_URL}
               className="btn btn-primary btn-sm"
